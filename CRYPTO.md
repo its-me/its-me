@@ -17,7 +17,7 @@
 | Monero | XMR |  |  | [`48cEATk2xBBFxuJMoKwJiwMZPqT4xRKbAJiMHGSRut3N9pR6eFbCQwtR3qa7JM58a8gL18fqJWkEtQibZasovEoWRByKTyj`](https://xmrchain.net/search?value=48cEATk2xBBFxuJMoKwJiwMZPqT4xRKbAJiMHGSRut3N9pR6eFbCQwtR3qa7JM58a8gL18fqJWkEtQibZasovEoWRByKTyj) |
 | NEAR | NEAR | ✓ | ✓ | [`89fbe9f0a4af86a3b956896708ece5879c272eb85263408dba9ea3df578dd756`](https://nearblocks.io/address/89fbe9f0a4af86a3b956896708ece5879c272eb85263408dba9ea3df578dd756) |
 | Polygon | POL | ✓ | ✓ | [`0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1`](https://polygonscan.com/address/0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1) |
-| Solana | SOL | ✓ | ✓ | [`GunMwKkQ512kNEuYnyXi3wcY8pYmeqmswjRuSGo1MGdx`](https://explorer.solana.com/address/GunMwKkQ512kNEuYnyXi3wcY8pYmeqmswjRuSGo1MGdx) |
+| Solana | SOL | ✓ | ✓ | [`3g8b5QSnApcku7PHJFqt7W4zd5wyXt6VxARhME5YswPG`](https://explorer.solana.com/address/3g8b5QSnApcku7PHJFqt7W4zd5wyXt6VxARhME5YswPG) |
 | Sui | SUI |  | ✓ | [`0x767342797710dff7d39ca74470ca56f6349182ded8285f2a80915339d6ac329f`](https://suiscan.xyz/mainnet/account/0x767342797710dff7d39ca74470ca56f6349182ded8285f2a80915339d6ac329f) |
 | TON | GRAM | ✓ | ✓ | [`UQBBhCZS5HUxMamRrEHb8J1GId3hbGEAVyXNGl6fMnrpVhUs`](https://tonscan.org/address/UQBBhCZS5HUxMamRrEHb8J1GId3hbGEAVyXNGl6fMnrpVhUs) |
 | TRON | TRX | ✓ | ✓ | [`TSwZGGfbUoDBruAjECiSpZxUNGr97XQs2L`](https://tronscan.org/#/address/TSwZGGfbUoDBruAjECiSpZxUNGr97XQs2L) |
