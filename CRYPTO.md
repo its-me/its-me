@@ -3,20 +3,20 @@
 | Network | Coin | USDT | USDC | Address |
 |---|---|---|---|---|
 | Aptos | APT | ✓ | ✓ | [`0xe93c12fdaa31743aac95d2bb12c98677812a49e7a87df5700b50bd37e3f0b7df`](https://explorer.aptoslabs.com/account/0xe93c12fdaa31743aac95d2bb12c98677812a49e7a87df5700b50bd37e3f0b7df) |
-| Arbitrum | ARB | ✓ | ✓ | [`0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1`](https://arbiscan.io/address/0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1) |
-| Avalanche C-Chain | AVAXC | ✓ | ✓ | [`0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1`](https://subnets.avax.network/c-chain/address/0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1) |
-| Base |  |  | ✓ | [`0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1`](https://basescan.org/address/0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1) |
+| Arbitrum | ARB | ✓ | ✓ | [`0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392`](https://arbiscan.io/address/0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392) |
+| Avalanche C-Chain | AVAXC | ✓ | ✓ | [`0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392`](https://subnets.avax.network/c-chain/address/0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392) |
+| Base |  |  | ✓ | [`0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392`](https://basescan.org/address/0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392) |
 | Bitcoin | BTC |  |  | [`bc1qw2s7yrcr60w54fp2fhfgfps0lz6m7gt6g3r4uz`](https://www.blockchain.com/explorer/addresses/btc/bc1qw2s7yrcr60w54fp2fhfgfps0lz6m7gt6g3r4uz) |
 | Bitcoin Cash | BCH |  |  | [`qqaahfz58hu5guyxpfucpyshpceeucguxqdx3zhdml`](https://www.blockchain.com/explorer/addresses/bch/qqaahfz58hu5guyxpfucpyshpceeucguxqdx3zhdml) |
-| BNB Chain | BNB | ✓ | ✓ | [`0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1`](https://bscscan.com/address/0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1) |
+| BNB Chain | BNB | ✓ | ✓ | [`0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392`](https://bscscan.com/address/0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392) |
 | Cardano | ADA |  |  | [`addr1q8m0t9z6x9dkaljycgx2xzvwn7xendrk34sugggalsvrvlxt4tz4mmlf5ra36cmmlrhg3s6su5cxmryg78yvlmq65thszddtsl`](https://cardanoscan.io/address/addr1q8m0t9z6x9dkaljycgx2xzvwn7xendrk34sugggalsvrvlxt4tz4mmlf5ra36cmmlrhg3s6su5cxmryg78yvlmq65thszddtsl) |
 | Dogecoin | DOGE |  |  | [`DPiFBhFxvzEYyhUnXuWEuKNbs3EwpZ7HtZ`](https://dogechain.info/address/DPiFBhFxvzEYyhUnXuWEuKNbs3EwpZ7HtZ) |
-| Ethereum | ETH | ✓ | ✓ | [`0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1`](https://etherscan.io/address/0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1) |
+| Ethereum | ETH | ✓ | ✓ | [`0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392`](https://etherscan.io/address/0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392) |
 | Filecoin | FIL |  |  | [`f1oinaaokxeta4zz2axetdiiospvobqxfk65vif3y`](https://filfox.info/en/address/f1oinaaokxeta4zz2axetdiiospvobqxfk65vif3y) |
 | Litecoin | LTC |  |  | [`ltc1qe94nvk5znqptjetgyqlyj540y3y45rwqzmap3g`](https://litecoinblockexplorer.net/address/ltc1qe94nvk5znqptjetgyqlyj540y3y45rwqzmap3g) |
 | Monero | XMR |  |  | [`48cEATk2xBBFxuJMoKwJiwMZPqT4xRKbAJiMHGSRut3N9pR6eFbCQwtR3qa7JM58a8gL18fqJWkEtQibZasovEoWRByKTyj`](https://xmrchain.net/search?value=48cEATk2xBBFxuJMoKwJiwMZPqT4xRKbAJiMHGSRut3N9pR6eFbCQwtR3qa7JM58a8gL18fqJWkEtQibZasovEoWRByKTyj) |
 | NEAR | NEAR | ✓ | ✓ | [`89fbe9f0a4af86a3b956896708ece5879c272eb85263408dba9ea3df578dd756`](https://nearblocks.io/address/89fbe9f0a4af86a3b956896708ece5879c272eb85263408dba9ea3df578dd756) |
-| Polygon | POL | ✓ | ✓ | [`0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1`](https://polygonscan.com/address/0x1BaaB0CB6bE6e03430523Fa4F6dEF507aDF720A1) |
+| Polygon | POL | ✓ | ✓ | [`0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392`](https://polygonscan.com/address/0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392) |
 | Solana | SOL | ✓ | ✓ | [`3g8b5QSnApcku7PHJFqt7W4zd5wyXt6VxARhME5YswPG`](https://explorer.solana.com/address/3g8b5QSnApcku7PHJFqt7W4zd5wyXt6VxARhME5YswPG) |
 | Sui | SUI |  | ✓ | [`0x767342797710dff7d39ca74470ca56f6349182ded8285f2a80915339d6ac329f`](https://suiscan.xyz/mainnet/account/0x767342797710dff7d39ca74470ca56f6349182ded8285f2a80915339d6ac329f) |
 | TON | GRAM | ✓ | ✓ | [`UQBBhCZS5HUxMamRrEHb8J1GId3hbGEAVyXNGl6fMnrpVhUs`](https://tonscan.org/address/UQBBhCZS5HUxMamRrEHb8J1GId3hbGEAVyXNGl6fMnrpVhUs) |
