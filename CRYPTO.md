@@ -14,7 +14,7 @@
 | Ethereum | ETH | ✓ | ✓ | [`0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392`](https://etherscan.io/address/0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392) |
 | Filecoin | FIL |  |  | [`f1ayugab65hj7467oq57kh2r622gce3lr77h6b5pi`](https://filfox.info/en/address/f1ayugab65hj7467oq57kh2r622gce3lr77h6b5pi) |
 | Litecoin | LTC |  |  | [`ltc1quehdmcfscftu70h59pffgr9jglc94wcyw0pvvc`](https://litecoinblockexplorer.net/address/ltc1quehdmcfscftu70h59pffgr9jglc94wcyw0pvvc) |
-| Monero | XMR |  |  | [`48cEATk2xBBFxuJMoKwJiwMZPqT4xRKbAJiMHGSRut3N9pR6eFbCQwtR3qa7JM58a8gL18fqJWkEtQibZasovEoWRByKTyj`](https://xmrchain.net/search?value=48cEATk2xBBFxuJMoKwJiwMZPqT4xRKbAJiMHGSRut3N9pR6eFbCQwtR3qa7JM58a8gL18fqJWkEtQibZasovEoWRByKTyj) |
+| Monero | XMR |  |  | [`46to8zDKKwpjG6an1WtchH9exFbVbedNVQqM5QsjTBHWVesSgYbGkCaT4CBpRcC75FcYVRiJUt9p36d1R9FBLCh92V6gaRH`](https://xmrchain.net/search?value=46to8zDKKwpjG6an1WtchH9exFbVbedNVQqM5QsjTBHWVesSgYbGkCaT4CBpRcC75FcYVRiJUt9p36d1R9FBLCh92V6gaRH) |
 | NEAR | NEAR | ✓ | ✓ | [`97a6f03840aa805f0bfb49ee18f91e9647cadda7f60e83f752c7cfdfd0bd2bcd`](https://nearblocks.io/address/97a6f03840aa805f0bfb49ee18f91e9647cadda7f60e83f752c7cfdfd0bd2bcd) |
 | Polygon | POL | ✓ | ✓ | [`0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392`](https://polygonscan.com/address/0xB7a07Bf6a68A368E9c5d900e53Cb772b96c50392) |
 | Solana | SOL | ✓ | ✓ | [`3g8b5QSnApcku7PHJFqt7W4zd5wyXt6VxARhME5YswPG`](https://explorer.solana.com/address/3g8b5QSnApcku7PHJFqt7W4zd5wyXt6VxARhME5YswPG) |
